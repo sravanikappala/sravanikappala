@@ -1,5 +1,20 @@
-## Hi there 👋
+## Hi
+ I'm Sravani 👋
 
+🎓 B.Tech Student
+
+💻 Skills:
+- Python
+- C Programming
+- Git & GitHub
+
+🚀 Projects:
+- Alarm Clock
+- Python Lab Programs
+
+📚 Currently Learning:
+- Data Structures
+- GUI Programming
 <!--
 **sravanikappala/sravanikappala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
