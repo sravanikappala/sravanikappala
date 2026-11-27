@@ -4,6 +4,7 @@
 🎓 B.Tech Student
 
 💻 Skills:
+-java
 - Python
 - C Programming
 - Git & GitHub
@@ -11,6 +12,8 @@
 🚀 Projects:
 - Alarm Clock
 - Python Lab Programs
+_hamiltonian game
+
 
 📚 Currently Learning:
 - Data Structures
